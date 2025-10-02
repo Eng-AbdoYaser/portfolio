@@ -1,0 +1,710 @@
+root {
+    --main-color: #1C1C1C;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.row {
+    margin-right: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+/* start nav */
+
+.navbar {
+    padding: 20px 0 30px;
+    color: var(--main-color);
+}
+
+.navbar .container {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.navbar a {
+    color: var(--main-color);
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+}
+
+.navbar a {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 25px;
+}
+
+.navbar .collapse .navbar-nav li {
+    margin: 0px 20px 0 0;
+}
+
+@media screen and(max-width:768) {
+    .navbar .collapse .navbar-nav li {
+        margin: 0px 10px 0 0;
+    }
+}
+
+.navbar .collapse .navbar-nav a {
+    color: var(--main-color);
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* end nav */
+
+
+/* start home */
+
+.home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../imgs/bg.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.home h5 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.home h1 {
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 1.2;
+}
+
+@media (min-width: 1400px) {
+    .home h1 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 1399px) {
+    .home h1 {
+        font-size: 50px;
+    }
+}
+
+.home h1::after {
+    content: "";
+    animation: typer 5s infinite;
+    font-weight: 400;
+}
+
+
+/* Larry Daniels ,Developer, Designer */
+
+@keyframes typer {
+    0% {
+        content: "|";
+    }
+    2% {
+        content: "L|";
+    }
+    4% {
+        content: "La|";
+    }
+    6% {
+        content: "Lar|";
+    }
+    8% {
+        content: "Larr|";
+    }
+    10% {
+        content: "Larry|";
+    }
+    12% {
+        content: "Larry |";
+    }
+    14% {
+        content: "Larry D|";
+    }
+    16% {
+        content: "Larry Da|";
+    }
+    18% {
+        content: "Larry Dan|";
+    }
+    20% {
+        content: "Larry Dani|";
+    }
+    22% {
+        content: "Larry Danie|";
+    }
+    24% {
+        content: "Larry Daniel|";
+    }
+    26% {
+        content: "Larry Daniels |";
+    }
+    28% {
+        content: "Larry Daniel|";
+    }
+    30% {
+        content: "Larry Danie|";
+    }
+    32% {
+        content: "Larry Dani|";
+    }
+    34% {
+        content: "Larry Dan|";
+    }
+    36% {
+        content: "Larry Da|";
+    }
+    38% {
+        content: "Larry D|";
+    }
+    40% {
+        content: "Larry |";
+    }
+    42% {
+        content: "Larry|";
+    }
+    44% {
+        content: "Larr|";
+    }
+    46% {
+        content: "Lar|";
+    }
+    48% {
+        content: "La|";
+    }
+    50% {
+        content: "L|";
+    }
+    52% {
+        content: "|";
+    }
+    54% {
+        content: "D|";
+    }
+    56% {
+        content: "De|";
+    }
+    58% {
+        content: "Dev|";
+    }
+    60% {
+        content: "Deve|";
+    }
+    60% {
+        content: "Devel|";
+    }
+    62% {
+        content: "Develo|";
+    }
+    64% {
+        content: "Develop|";
+    }
+    66% {
+        content: "Develope|";
+    }
+    68% {
+        content: "Developer|";
+    }
+    70% {
+        content: "Developer |";
+    }
+    72% {
+        content: "Developer|";
+    }
+    74% {
+        content: "Develope|";
+    }
+    76% {
+        content: "Develop|";
+    }
+    78% {
+        content: "Develo|";
+    }
+    80% {
+        content: "Devel|";
+    }
+    82% {
+        content: "Deve|";
+    }
+    84% {
+        content: "Dev|";
+    }
+    86% {
+        content: "De|";
+    }
+    88% {
+        content: "Des|";
+    }
+    90% {
+        content: "Desi|";
+    }
+    92% {
+        content: "Desig|";
+    }
+    94% {
+        content: "Design|";
+    }
+    96% {
+        content: "Designe|";
+    }
+    98% {
+        content: "Designer|";
+    }
+    98% {
+        content: "Designer |";
+    }
+    100% {
+        content: "Designer |";
+    }
+}
+
+.home .container span i {
+    width: fit-content;
+    height: fit-content;
+    font-size: 15px;
+}
+
+.home .container span {
+    background-color: #0000007d;
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 5px 0 0;
+}
+
+
+/* end home*/
+
+
+/* start about */
+
+.mb-30 {
+    margin-bottom: 30px;
+}
+
+.About .about-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.About .about-img img {
+    width: 70%;
+    padding: 0 0 30px 30px;
+    background-image: url("../imgs/dots.png");
+    height: auto;
+}
+
+@media (max-width: 1399px) {
+    .About .about-img img {
+        width: 100%;
+    }
+}
+
+.About .about-text h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    line-height: 33px;
+}
+
+.About .about-text span {
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.About .about-text p {
+    font-size: 15px;
+    line-height: 24px;
+}
+
+.About .about-text .progress {
+    margin-bottom: 5%;
+    border-radius: 5px;
+    height: 25px;
+}
+
+.About .about-text .progress .progress-bar {
+    background-color: #1C1C1C;
+    text-align: end;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.About .about-text button {
+    font-size: 14px;
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-color: #1C1C1C;
+}
+
+.About .about-text .Download-cv {
+    background-color: #1C1C1C;
+    color: #ffffff;
+    transition: all 0.5s;
+}
+
+.About .about-text .Download-cv:hover {
+    background-color: #ffffff;
+    color: #1C1C1C;
+}
+
+.About .about-text .Contact-Me {
+    transition: all 0.5s;
+}
+
+.About .about-text .Contact-Me:hover {
+    background-color: #1C1C1C;
+    color: #ffffff;
+}
+
+
+/* end about */
+
+
+/* start services */
+
+.services {
+    background-color: #F7F7F7;
+}
+
+.h3-container {
+    width: fit-content;
+    display: flex;
+}
+
+.heading {
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    background-image: url("../imgs/dots.png");
+    color: #343434;
+}
+
+.services .card {
+    padding: 50px 0px;
+}
+
+.services .card-container:hover .icon-contanier {
+    background-color: #1C1C1C;
+    color: #f4f4f4;
+}
+
+.services .card-container .icon-contanier {
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    padding: 10px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s;
+}
+
+.services .card-container i {
+    font-size: 30px;
+}
+
+.services .card-container .card-body h6 {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.services .card-container .card-body p {
+    font-size: 14px;
+}
+
+
+/* end services */
+
+
+/* start Portfolio */
+
+.Portfolio .container .layer:hover {
+    top: 5px;
+    opacity: 1;
+}
+
+.Portfolio .container .layer {
+    top: 10px;
+    left: 5px;
+    /* right: 5px; */
+    bottom: 5px;
+    width: 97%;
+    background-color: #F7F7F7;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.Portfolio .container .layer h6 {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.Portfolio .container .layer:hover i {
+    margin-top: 0;
+}
+
+.Portfolio .container .layer i {
+    border-radius: 50%;
+    padding: 10px;
+    background-color: #1C1C1C;
+    color: #F7F7F7;
+    transition: all 0.2s;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.5s;
+}
+
+.Portfolio .container .layer i:hover {
+    background-color: #F7F7F7;
+    color: #1C1C1C;
+}
+
+.nav-pills .nav-link.active {
+    background-color: transparent;
+    color: #1C1C1C;
+    border-bottom: 2px solid #1C1C1C;
+    border-radius: 0;
+    transition: border-bottom 0.2s;
+}
+
+.nav-link:hover {
+    color: #1C1C1C;
+}
+
+.nav-link {
+    color: #1C1C1C;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+/* end Portfolio */
+
+
+/* start Testimonials */
+
+.Testimonials {
+    background-color: #F7F7F7;
+}
+
+.Testimonials-img img {
+    width: 90px;
+    height: 90px;
+}
+
+.Testimonial-card h6 {
+    margin: 30px 0 5px 0;
+    font-weight: 600;
+}
+
+.Testimonial-card p {
+    font-size: 15px;
+}
+
+.Testimonial-card span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.carousel-indicators {
+    bottom: -50px;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #869791;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+}
+
+
+/* end Testimonials */
+
+
+/* start break */
+
+.break i {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.break h3 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.break p {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+
+/* end break */
+
+
+/* start team */
+
+.Team {
+    background-color: #F7F7F7;
+}
+
+.Team .card-text {
+    background-color: #5B5B5B;
+    border-radius: 0 0 5px 5px;
+}
+
+.Team .team-card img {
+    transition: all 0.5s;
+}
+
+.Team .team-card img:hover {
+    transform: scale(1.2);
+}
+
+.Team .team-card:hover .layer {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    width: 95%;
+    height: 95%;
+    transform: rotateY(360deg);
+    opacity: 0.9;
+}
+
+.Team .layer {
+    top: 25%;
+    left: 25%;
+    width: 50%;
+    height: 50%;
+    background-color: #F7F7F7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    opacity: 0;
+    transition: all 0.5s;
+    transform: rotateY(180deg);
+}
+
+.Team .layer span {
+    margin: 0 5px;
+}
+
+.Team .layer i {
+    color: #F7F7F7;
+    background-color: #1C1C1C;
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid #1C1C1C;
+    border-radius: 50%;
+}
+
+.Team .layer i:hover {
+    color: #1C1C1C;
+    background-color: #F7F7F7;
+}
+
+
+/* end team*/
+
+
+/* start contact */
+
+.Contact i {
+    font-size: 25px;
+    color: #1C1C1C;
+    background-color: #F7F7F7;
+    border-radius: 50%;
+    padding: 20px;
+    margin-bottom: 10px;
+    transition: all 0.5s;
+}
+
+.Contact i:hover {
+    color: #F7F7F7;
+    background-color: #1C1C1C;
+}
+
+.Contact h6 {
+    font-weight: 700;
+}
+
+.Contact p {
+    font-size: 15px;
+}
+
+.Contact form button:hover {
+    background-color: #ffffff;
+    color: #1C1C1C;
+    border-color: #1C1C1C;
+}
+
+.Contact form button {
+    font-size: 13px;
+    padding: 10px 40px;
+    margin-top: 10px;
+    background-color: #1C1C1C;
+    color: #ffffff;
+    transition: all 0.5s;
+    border: 1px solid #1C1C1C;
+}
+
+.form-control {
+    background-color: #F4F4F4;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    background-color: #F4F4F4;
+}
+
+.first-inputs {
+    display: flex;
+}
+
+@media screen and (max-width:992) {
+    .Contact form .first-inputs {
+        display: block;
+    }
+    .Contact form .first-inputs input {
+        width: 100%;
+        margin-top: 16px;
+    }
+}
+
+
+/* حاولت اعملها و مشيت ورا المراجعه و مشتغلتش */
+
+
+/* end contact */
